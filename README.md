@@ -92,7 +92,7 @@ pie showData
 - [klsheng/myinvois-php-sdk](https://github.com/klsheng/myinvois-php-sdk) - A PHP client library for the MyInvois APIs. This is an SDK, not an accounting system; you still have to implement document mapping, signing and error handling. ![Stars](https://img.shields.io/github/stars/klsheng/myinvois-php-sdk?style=flat-square&label=%E2%AD%90)
 - [Odoo Malaysia e-invoicing](https://github.com/odoo/odoo/tree/20.0/addons/l10n_my_edi) - The official Odoo l10n_my_edi module for submitting invoices to MyInvois. Official Odoo 20 docs say the taxpayer must add ODOO S.A. as a MyTax intermediary. The module is LGPL-3 in the Community tree.
 - [Odoo Malaysia e-invoicing for POS](https://github.com/odoo/odoo/tree/20.0/addons/l10n_my_edi_pos) - The official Odoo l10n_my_edi_pos module for sending POS and consolidated POS invoices to MyInvois, using the same intermediary architecture. Confirm availability in your edition.
-- [syukranDev/e-invoice-sdk-nodejs](https://github.com/syukranDev/e-invoice-sdk-nodejs) - A Node.js SDK aimed at LHDN e-invoicing and MyInvois. Verify against the current official API and pre-production before production use. ![Stars](https://img.shields.io/github/stars/syukranDev/e-invoice-sdk-nodejs?style=flat-square&label=%E2%AD%90)
+- [syukranDev/e-invoice-sdk-nodejs](https://github.com/syukranDev/e-invoice-sdk-nodejs) - A Node.js SDK aimed at LHDN e-invoicing and MyInvois. Verify against the current official API and pre-production before production use. Stale: last push 2024-07-30, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/syukranDev/e-invoice-sdk-nodejs?style=flat-square&label=%E2%AD%90)
 
 ## Verified Malaysia localization in Odoo
 
